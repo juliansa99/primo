@@ -210,42 +210,57 @@ body {
    ======================= */
 @media (max-width: 768px){
 
+  /* Header */
   .top{
     flex-direction:column;
-    gap:10px;
+    gap:8px;
     text-align:center;
+    padding: 14px 16px;
   }
 
   .top h1{
-    font-size:22px;
+    font-size:26px;
   }
 
   .score{
     font-size:16px;
   }
 
-  /* tablero: 2 columnas en celular */
+  /* ✅ Tablero: mantener 5 columnas y scrollear horizontal */
+  main{
+    overflow-x:auto;
+    -webkit-overflow-scrolling: touch;
+    padding: 14px 12px 18px;
+  }
+
   .board{
-    grid-template-columns: repeat(2, 1fr);
-    gap:12px;
+    grid-template-columns: repeat(5, 1fr); /* SIEMPRE 5 */
+    gap:10px;
+    min-width: 760px; /* fuerza ancho para que no se rompa */
+    margin: 0;
   }
 
   .cat{
     font-size:14px;
-    padding:10px 6px;
+    padding:10px 8px;
   }
 
   .cell{
-    font-size:18px;
-    min-height:56px;
-    padding:14px;
+    font-size:20px;
+    min-height:70px;  /* más cómodo para tocar */
+    padding:0;        /* si ponés imágenes en el casillero */
   }
 
-  /* modal ocupa casi toda la pantalla */
+  /* Modal */
+  .modal{
+    padding: 14px;
+  }
+
   .modal-content{
     width:100%;
-    max-width:100%;
+    max-width:520px;
     border-radius:16px;
+    padding: 18px;
   }
 
   .modal-content h2{
@@ -257,7 +272,9 @@ body {
   }
 
   .buttons{
+    display:flex;
     flex-direction:column;
+    gap:10px;
   }
 
   .buttons button{
@@ -267,7 +284,5 @@ body {
   .btn-options{
     width:100%;
   }
-
-
 }
 
