@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Panel de Preguntas</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <header class="top">
+    <h1>JEROPARDY</h1>
+    <div class="score">Primo Puntos: <span id="score">0</span></div>
+  </header>
+
+  <main>
+    <div class="board" id="board"></div>
+  </main>
+
+
+
+  <div class="modal" id="modal">
+  <div class="modal-content">
+  <h2 id="question"></h2>
+
+
+  <p class="bonus">Responder sin opciones: <strong>+30 puntos extra</strong></p>
+
+  <!-- botón para mostrar opciones -->
+  <button id="btnOptions" class="btn-options">
+    Mostrar opciones (sin bonus)
+  </button>
+
+  <!-- opciones ocultas -->
+  <div id="optionsBox" class="options hidden"></div>
+
+<input 
+  type="text"
+  id="answer"
+  placeholder="Tu respuesta"
+  autocomplete="off"
+/>
+
+  <div class="buttons">
+    <button onclick="checkAnswer()">Responder</button>
+    <button onclick="closeModal()">Cancelar</button>
+  </div>
+</div>
+
+
+
+
+  <script src="script.js"></script>
+</body>
+</html>
